@@ -1,0 +1,83 @@
+body {
+  margin: 0;
+  background-color: hsl(0, 0%, 95%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 15px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card {
+  width: 15vw;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  row-gap: 25px;
+}
+
+.card1 {
+  background-color: hsl(31, 77%, 52%);
+  border-radius: 10px 0 0 10px;
+}
+
+.car {
+  width: 50px;
+}
+
+.head {
+  color: white;
+  text-transform: uppercase;
+}
+
+.text {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.link {
+  background-color: white;
+  border-radius: 30px;
+  padding: 10px 25px;
+  width: fit-content;
+}
+
+.card1 a {
+  color: hsl(31, 77%, 52%);
+}
+
+.card2 {
+  background-color: hsl(184, 100%, 22%);
+}
+
+.card2 a {
+  color: hsl(184, 100%, 22%);
+}
+
+.card3 {
+  background-color: hsl(179, 100%, 13%);
+  border-radius: 0 10px 10px 0;
+}
+
+.card3 a {
+  color: hsl(179, 100%, 13%);
+}
+
+@media screen and (max-width: 657px) {
+  .cards {
+    flex-direction: column;
+    height: fit-content;
+  }
+
+  .card {
+    width: 70vw;
+    margin: 10px 0;
+    border-radius: 10px;
+  }
+}
